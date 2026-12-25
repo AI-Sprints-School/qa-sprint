@@ -1,28 +1,11 @@
 {
   "v": 2,
   "name": "Кошелёк",
-  "folders": [
-    {
-      "v": 2,
-      "name": "Позитивные",
-      "folders": [],
-      "requests": [],
-      "auth": { "authType": "inherit", "authActive": true },
-      "headers": []
-    },
-    {
-      "v": 2,
-      "name": "Негативные",
-      "folders": [],
-      "requests": [],
-      "auth": { "authType": "inherit", "authActive": true },
-      "headers": []
-    }
-  ],
+  "folders": [],
   "requests": [
     {
       "v": "7",
-      "name": "Баланс своего кошелька",
+      "name": "Баланс",
       "method": "GET",
       "endpoint": "<<base_url>>/api/wallet/balance",
       "params": [],
